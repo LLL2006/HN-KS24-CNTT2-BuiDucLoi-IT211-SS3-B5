@@ -1,0 +1,331 @@
+{
+  "info": {
+    "_postman_id": "ed004e6d-2883-4de2-bcd3-23268559e007",
+    "name": "SS3-BT5",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+    "_exporter_id": "50926208",
+    "_collection_link": "https://go.postman.co/collection/50926208-ed004e6d-2883-4de2-bcd3-23268559e007?source=collection_link"
+  },
+  "item": [
+    {
+      "name": "api/v1/books",
+      "protocolProfileBehavior": {
+        "disableBodyPruning": true
+      },
+      "request": {
+        "method": "GET",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": ""
+        },
+        "url": {
+          "raw": "{{url}}/api/v1/books",
+          "host": [
+            "{{url}}"
+          ],
+          "path": [
+            "api",
+            "v1",
+            "books"
+          ]
+        }
+      },
+      "response": [
+        {
+          "name": "Default",
+          "originalRequest": {
+            "method": "GET",
+            "header": [],
+            "body": {
+              "mode": "raw",
+              "raw": ""
+            },
+            "url": {
+              "raw": "{{url}}/api/v1/books",
+              "host": [
+                "{{url}}"
+              ],
+              "path": [
+                "api",
+                "v1",
+                "books"
+              ]
+            }
+          },
+          "code": 200,
+          "_postman_previewlanguage": null,
+          "header": null,
+          "cookie": [],
+          "body": "[\r\n  {\r\n    \"id\": 1,\r\n    \"title\": \"Lập trình Java và Spring Boot\",\r\n    \"author\": \"Nguyễn Văn A\",\r\n    \"year\": 2024,\r\n    \"available\": true\r\n  },\r\n  {\r\n    \"id\": 2,\r\n    \"title\": \"Cơ sở dữ liệu MySQL chuyên sâu\",\r\n    \"author\": \"Trần Thị B\",\r\n    \"year\": 2025,\r\n    \"available\": false\r\n  },\r\n  {\r\n    \"id\": 3,\r\n    \"title\": \"Thiết kế RESTful API với Postman\",\r\n    \"author\": \"Lê Hoàng C\",\r\n    \"year\": 2026,\r\n    \"available\": true\r\n  }\r\n]"
+        }
+      ]
+    },
+    {
+      "name": "api/v1/books/{id}",
+      "request": {
+        "method": "GET",
+        "header": []
+      },
+      "response": [
+        {
+          "name": "api/v1/books/{id}",
+          "originalRequest": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{url}}/api/v1/books/1",
+              "host": [
+                "{{url}}"
+              ],
+              "path": [
+                "api",
+                "v1",
+                "books",
+                "1"
+              ]
+            }
+          },
+          "_postman_previewlanguage": "",
+          "header": [],
+          "cookie": [
+            {
+              "expires": "Invalid Date",
+              "domain": "",
+              "path": ""
+            }
+          ],
+          "body": "\r\n  {\r\n    \"id\": 1,\r\n    \"title\": \"Lập trình Java và Spring Boot\",\r\n    \"author\": \"Nguyễn Văn A\",\r\n    \"year\": 2024,\r\n    \"available\": true\r\n  }\r\n"
+        }
+      ]
+    },
+    {
+      "name": "api/v1/books",
+      "request": {
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "  {\r\n    \"id\": 2,\r\n    \"title\": \"Lập trình Java và Spring Boot\",\r\n    \"author\": \"Nguyễn Văn A\",\r\n    \"year\": 2024,\r\n    \"available\": true\r\n  }",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "{{url}}/api/v1/books",
+          "host": [
+            "{{url}}"
+          ],
+          "path": [
+            "api",
+            "v1",
+            "books"
+          ]
+        }
+      },
+      "response": [
+        {
+          "name": "New Request",
+          "originalRequest": {
+            "method": "POST",
+            "header": [],
+            "url": {
+              "raw": "{{url}}/api/v1/books",
+              "host": [
+                "{{url}}"
+              ],
+              "path": [
+                "api",
+                "v1",
+                "books"
+              ]
+            }
+          },
+          "status": "Created",
+          "code": 201,
+          "_postman_previewlanguage": "",
+          "header": [],
+          "cookie": [
+            {
+              "expires": "Invalid Date",
+              "domain": "",
+              "path": ""
+            }
+          ],
+          "body": "\r\n  {\r\n    \"id\": 2,\r\n    \"title\": \"Lập trình Java và Spring Boot\",\r\n    \"author\": \"Nguyễn Văn A\",\r\n    \"year\": 2024,\r\n    \"available\": true\r\n  }"
+        }
+      ]
+    },
+    {
+      "name": "api/v1/books/{id}",
+      "request": {
+        "method": "PUT",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n\"id\": 1,\r\n\"title\": \"Lập trình Java và Spring Boot\",\r\n\"author\": \"Nguyễn Văn B\",\r\n\"year\": 2024,\r\n\"available\": true\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "{{url}}/api/v1/books/1",
+          "host": [
+            "{{url}}"
+          ],
+          "path": [
+            "api",
+            "v1",
+            "books",
+            "1"
+          ]
+        }
+      },
+      "response": [
+        {
+          "name": "api/v1/books/{id}",
+          "originalRequest": {
+            "method": "PUT",
+            "header": [],
+            "url": {
+              "raw": "{{url}}/api/v1/books/1",
+              "host": [
+                "{{url}}"
+              ],
+              "path": [
+                "api",
+                "v1",
+                "books",
+                "1"
+              ]
+            }
+          },
+          "status": "OK",
+          "code": 200,
+          "_postman_previewlanguage": "",
+          "header": [],
+          "cookie": [
+            {
+              "expires": "Invalid Date",
+              "domain": "",
+              "path": ""
+            }
+          ],
+          "body": "{\r\n  \"status\": \"Success\",\r\n  \"message\": \"Cập nhật thông tin sách thành công!\",\r\n  \"data\": {\r\n    \"id\": 1,\r\n    \"title\": \"Lập trình Java và Spring Boot (Tái bản 2026)\",\r\n    \"author\": \"Nguyễn Văn A\",\r\n    \"year\": 2026,\r\n    \"available\": false\r\n  }\r\n}"
+        }
+      ]
+    },
+    {
+      "name": "api/v1/books/1",
+      "request": {
+        "method": "DELETE",
+        "header": [],
+        "url": {
+          "raw": "{{url}}/api/v1/books/1",
+          "host": [
+            "{{url}}"
+          ],
+          "path": [
+            "api",
+            "v1",
+            "books",
+            "1"
+          ]
+        }
+      },
+      "response": [
+        {
+          "name": "New Request",
+          "originalRequest": {
+            "method": "DELETE",
+            "header": [],
+            "url": {
+              "raw": "{{url}}/api/v1/books/1",
+              "host": [
+                "{{url}}"
+              ],
+              "path": [
+                "api",
+                "v1",
+                "books",
+                "1"
+              ]
+            }
+          },
+          "status": "No Content",
+          "code": 204,
+          "_postman_previewlanguage": "",
+          "header": [],
+          "cookie": [
+            {
+              "expires": "Invalid Date",
+              "domain": "",
+              "path": ""
+            }
+          ],
+          "body": ""
+        }
+      ]
+    },
+    {
+      "name": "GetBookByAuthor",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "{{url}}/api/v1/books/Nguyen",
+          "host": [
+            "{{url}}"
+          ],
+          "path": [
+            "api",
+            "v1",
+            "books",
+            "Nguyen"
+          ]
+        }
+      },
+      "response": [
+        {
+          "name": "GetBookByAuthor",
+          "originalRequest": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{url}}/api/v1/books/Nguyen",
+              "host": [
+                "{{url}}"
+              ],
+              "path": [
+                "api",
+                "v1",
+                "books",
+                "Nguyen"
+              ]
+            }
+          },
+          "_postman_previewlanguage": "",
+          "header": [],
+          "cookie": [
+            {
+              "expires": "Invalid Date",
+              "domain": "",
+              "path": ""
+            }
+          ],
+          "body": ""
+        }
+      ]
+    }
+  ],
+  "variable": [
+    {
+      "key": "url",
+      "value": "https://fd5edf1b-1e98-4c99-91de-47c194b28808.mock.pstmn.io"
+    }
+  ]
+}
